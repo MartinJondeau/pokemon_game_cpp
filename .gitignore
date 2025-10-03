@@ -1,0 +1,49 @@
+# === Visual Studio ===
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# === Build artifacts ===
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ipch
+*.pch
+*.ilk
+*.log
+
+# === CMake (si utilisé) ===
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# === NuGet ===
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# === Backup & temp files ===
+*.tmp
+*.bak
+*.swp
+*~
+*.log
+
+# === Git ===
+*.orig
+
+# === Ignore by Visual Studio automatically ===
+Generated\ Files/
+
+# === Optional
